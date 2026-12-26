@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions | Westbridge International College</title>
+  <meta name="description" content="Admission requirements, application process and enquiry form for Westbridge International College.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <script>(function(){try{var t=localStorage.getItem("wic-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Westbridge International College logo" class="brand-logo" width="44" height="44">
+        <span class="brand-text"><strong>Westbridge</strong><small>International College</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="teachers.html">Teachers</a></li>
+          <li><a href="admissions.html" aria-current="page" class="active">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Admissions</h1>
+        <p>Join the Westbridge community.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Admission Requirements</h2>
+          <p>Prospective students must complete the admission application process and provide the required academic records and supporting documentation.</p>
+          <h3>Quick facts</h3>
+          <ul class="check-list">
+            <li>Private co-educational secondary college.</li>
+            <li>Junior Secondary (JSS1&ndash;JSS3) and Senior Secondary (SS1&ndash;SS3).</li>
+            <li>Day-school programme. Boarding is not currently offered.</li>
+            <li>Academic session runs from September to July.</li>
+            <li>School hours: 7:30 AM&ndash;3:00 PM.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>How to Apply</h2>
+          <ol class="steps">
+        <li><strong>Make an enquiry</strong><span>Contact the admissions office by email, telephone or the enquiry form below.</span></li>
+        <li><strong>Complete the application</strong><span>Fill in the admission application process and submit the required academic records and supporting documentation.</span></li>
+        <li><strong>Review by the school</strong><span>The admissions team reviews your application and contacts you about the next steps.</span></li>
+        <li><strong>Receive your decision</strong><span>Successful applicants are informed and given enrolment guidance.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="enquiry">
+      <div class="container narrow">
+        <h2>Admission Enquiry</h2>
+        <p class="section-intro">Send your enquiry to admissions@westbridgecollege.edu.ng or use this form.</p>
+        <form class="form" data-validate novalidate>
+        <div class="form-row">
+          <label for="adm-name">Parent / Guardian Full Name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="adm-name" name="adm-name" required placeholder="Your full name" aria-describedby="adm-name-error" autocomplete="name">
+          <p class="field-error" id="adm-name-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="adm-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="adm-email" name="adm-email" required placeholder="you@example.com" aria-describedby="adm-email-error" autocomplete="email">
+          <p class="field-error" id="adm-email-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="adm-phone">Phone Number</label>
+          <input type="tel" id="adm-phone" name="adm-phone" placeholder="+234 800 000 0000" aria-describedby="adm-phone-error" autocomplete="tel">
+          <p class="field-error" id="adm-phone-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="adm-class">Class Applying For <span class="req" aria-hidden="true">*</span></label>
+          <select id="adm-class" name="adm-class" required aria-describedby="adm-class-error">
+            <option value="">Select a class</option>
+            <option value="JSS1">JSS1</option>
+            <option value="JSS2">JSS2</option>
+            <option value="JSS3">JSS3</option>
+            <option value="SS1">SS1</option>
+            <option value="SS2">SS2</option>
+            <option value="SS3">SS3</option>
+          </select>
+          <p class="field-error" id="adm-class-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="adm-message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="adm-message" name="adm-message" rows="5" required placeholder="Tell us about the student and your enquiry" minlength="10" aria-describedby="adm-message-error"></textarea>
+          <p class="field-error" id="adm-message-error" role="alert"></p>
+        </div>
+          <button type="submit" class="btn btn-primary">Send Enquiry</button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Westbridge International College</h3>
+        <p class="motto">Knowledge &bull; Character &bull; Excellence</p>
+        <p>A private co-educational secondary college in Abuja, Nigeria, offering the Nigerian National Curriculum from JSS1 to SS3.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Academic Programmes</a></li>
+          <li><a href="teachers.html">Faculty</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Plot 245, Education District<br>
+          Abuja, Federal Capital Territory<br>
+          Nigeria
+        </address>
+        <p>Tel: +234 800 123 4567<br>
+        <a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></p>
+        <p>Office hours: Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Westbridge International College.</p>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>
