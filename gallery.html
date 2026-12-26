@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Westbridge International College</title>
+  <meta name="description" content="Photographs of Westbridge International College facilities, classrooms and events.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <script>(function(){try{var t=localStorage.getItem("wic-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Westbridge International College logo" class="brand-logo" width="44" height="44">
+        <span class="brand-text"><strong>Westbridge</strong><small>International College</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="teachers.html">Teachers</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html" aria-current="page" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Gallery</h1>
+        <p>A look at our facilities, classrooms and student life.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="chip-row" id="gallery-filters" role="group" aria-label="Filter photographs"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <noscript><p class="note">Please enable JavaScript to view the gallery.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Westbridge International College</h3>
+        <p class="motto">Knowledge &bull; Character &bull; Excellence</p>
+        <p>A private co-educational secondary college in Abuja, Nigeria, offering the Nigerian National Curriculum from JSS1 to SS3.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Academic Programmes</a></li>
+          <li><a href="teachers.html">Faculty</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Plot 245, Education District<br>
+          Abuja, Federal Capital Territory<br>
+          Nigeria
+        </address>
+        <p>Tel: +234 800 123 4567<br>
+        <a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></p>
+        <p>Office hours: Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Westbridge International College.</p>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <dialog id="lightbox" class="modal lightbox" aria-label="Photo viewer">
+    <figure>
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">&lsaquo;</button>
+    <button type="button" class="lb-nav lb-next" aria-label="Next photo">&rsaquo;</button>
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+  </dialog>
+</body>
+</html>
