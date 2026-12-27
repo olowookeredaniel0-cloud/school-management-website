@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Westbridge International College</title>
+  <meta name="description" content="Contact Westbridge International College: address, email, telephone, enquiry form and FAQs.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <script>(function(){try{var t=localStorage.getItem("wic-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Westbridge International College logo" class="brand-logo" width="44" height="44">
+        <span class="brand-text"><strong>Westbridge</strong><small>International College</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="teachers.html">Teachers</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page" class="active">Contact</a></li>
+          <li><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Get in Touch</h2>
+          <address class="address-block">
+            <strong>Westbridge International College</strong><br>
+            Plot 245, Education District<br>
+            Abuja, Federal Capital Territory<br>
+            Nigeria
+          </address>
+          <div class="table-wrap">
+          <table class="data-table">
+            <tbody>
+              <tr><th scope="row">General Enquiries</th><td><a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></td></tr>
+              <tr><th scope="row">Admissions</th><td><a href="mailto:admissions@westbridgecollege.edu.ng">admissions@westbridgecollege.edu.ng</a></td></tr>
+              <tr><th scope="row">Academic Affairs</th><td><a href="mailto:academics@westbridgecollege.edu.ng">academics@westbridgecollege.edu.ng</a></td></tr>
+              <tr><th scope="row">Administration</th><td><a href="mailto:admin@westbridgecollege.edu.ng">admin@westbridgecollege.edu.ng</a></td></tr>
+              <tr><th scope="row">Telephone</th><td>+234 800 123 4567</td></tr>
+              <tr><th scope="row">Office Hours</th><td>Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div>
+          <h2>Send Us a Message</h2>
+          <form class="form" data-validate novalidate>
+        <div class="form-row">
+          <label for="c-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="c-name" name="c-name" required placeholder="Your full name" aria-describedby="c-name-error" autocomplete="name">
+          <p class="field-error" id="c-name-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="c-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="c-email" name="c-email" required placeholder="you@example.com" aria-describedby="c-email-error" autocomplete="email">
+          <p class="field-error" id="c-email-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="c-phone">Phone Number</label>
+          <input type="tel" id="c-phone" name="c-phone" placeholder="+234 800 000 0000" aria-describedby="c-phone-error" autocomplete="tel">
+          <p class="field-error" id="c-phone-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="c-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="c-subject" name="c-subject" required placeholder="What is your message about?" aria-describedby="c-subject-error">
+          <p class="field-error" id="c-subject-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="c-dept">Department to Contact <span class="req" aria-hidden="true">*</span></label>
+          <select id="c-dept" name="c-dept" required aria-describedby="c-dept-error">
+            <option value="">Select a department</option>
+            <option value="General Enquiries">General Enquiries</option>
+            <option value="Admissions">Admissions</option>
+            <option value="Academic Affairs">Academic Affairs</option>
+            <option value="Finance Department">Finance Department</option>
+            <option value="Student Affairs">Student Affairs</option>
+            <option value="Technical Support">Technical Support</option>
+          </select>
+          <p class="field-error" id="c-dept-error" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <label for="c-message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="c-message" name="c-message" rows="5" required placeholder="Type your message here (at least 10 characters)" minlength="10" aria-describedby="c-message-error"></textarea>
+          <p class="field-error" id="c-message-error" role="alert"></p>
+        </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="container narrow">
+        <h2>Frequently Asked Questions</h2>
+        <div class="accordion">
+        <div class="accordion-item">
+          <h3><button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">What are the admission requirements?</button></h3>
+          <div class="accordion-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" hidden><p>Prospective students must complete the admission application process and provide the required academic records and supporting documentation.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3><button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">Does the school offer boarding facilities?</button></h3>
+          <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden><p>Westbridge operates a day-school programme. Boarding arrangements are not currently offered.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3><button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">When does the academic session begin?</button></h3>
+          <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden><p>The academic session typically begins in September and concludes in July.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3><button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">Does the school offer extracurricular activities?</button></h3>
+          <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden><p>Yes. Students can participate in sports, debate, music, drama, science clubs and other extracurricular activities.</p></div>
+        </div>
+        <div class="accordion-item">
+          <h3><button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">How can parents contact teachers?</button></h3>
+          <div class="accordion-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden><p>Parents can contact the school administration to arrange meetings with teachers and relevant academic personnel.</p></div>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Westbridge International College</h3>
+        <p class="motto">Knowledge &bull; Character &bull; Excellence</p>
+        <p>A private co-educational secondary college in Abuja, Nigeria, offering the Nigerian National Curriculum from JSS1 to SS3.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Academic Programmes</a></li>
+          <li><a href="teachers.html">Faculty</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Plot 245, Education District<br>
+          Abuja, Federal Capital Territory<br>
+          Nigeria
+        </address>
+        <p>Tel: +234 800 123 4567<br>
+        <a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></p>
+        <p>Office hours: Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Westbridge International College.</p>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+</body>
+</html>

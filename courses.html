@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Programmes | Westbridge International College</title>
+  <meta name="description" content="Browse, search and filter the Junior and Senior Secondary subjects offered at Westbridge International College.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <script>(function(){try{var t=localStorage.getItem("wic-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/courses.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Westbridge International College logo" class="brand-logo" width="44" height="44">
+        <span class="brand-text"><strong>Westbridge</strong><small>International College</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html" aria-current="page" class="active">Courses</a></li>
+          <li><a href="teachers.html">Teachers</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Academic Programmes</h1>
+        <p>Discover our academic curriculum across Junior and Secondary School.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="structure-box">
+          <p><strong>Academic structure:</strong> Junior Secondary School (JSS1, JSS2, JSS3) and Senior Secondary School (SS1, SS2, SS3), following the Nigerian National Curriculum.</p>
+        </div>
+
+        <form class="filters" id="course-filters" role="search" aria-label="Filter courses" onsubmit="return false">
+          <div class="filter-field filter-wide">
+            <label for="course-search">Search courses</label>
+            <input type="search" id="course-search" placeholder="Search by subject name or course code" autocomplete="off">
+          </div>
+          <div class="filter-field">
+            <label for="filter-dept">Department</label>
+            <select id="filter-dept"><option value="">All Departments</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-level">Academic Level</label>
+            <select id="filter-level">
+              <option value="">All Levels</option>
+              <option>Junior Secondary</option>
+              <option>Senior Secondary</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-class">Class</label>
+            <select id="filter-class">
+              <option value="">All Classes</option>
+              <option>JSS1</option><option>JSS2</option><option>JSS3</option>
+              <option>SS1</option><option>SS2</option><option>SS3</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-type">Course Type</label>
+            <select id="filter-type">
+              <option value="">All Types</option>
+              <option>Core</option>
+              <option>Elective</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-category">Category</label>
+            <select id="filter-category">
+              <option value="">All Categories</option>
+              <option>Science</option>
+              <option>Commercial</option>
+              <option>Arts</option>
+              <option>General</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="sort-by">Sort By</label>
+            <select id="sort-by">
+              <option value="department">Department</option>
+              <option value="name-asc">Course Name (A&ndash;Z)</option>
+              <option value="name-desc">Course Name (Z&ndash;A)</option>
+              <option value="code">Course Code</option>
+            </select>
+          </div>
+          <div class="filter-field filter-actions">
+            <button type="button" id="reset-filters" class="btn btn-outline">Reset filters</button>
+          </div>
+        </form>
+
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <div id="course-results"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>No subjects found</h3>
+          <p>No subjects match your search and filters. Try a different keyword or reset the filters.</p>
+        </div>
+        <noscript><p class="note">The course catalogue needs JavaScript to display. Please enable it in your browser.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Westbridge International College</h3>
+        <p class="motto">Knowledge &bull; Character &bull; Excellence</p>
+        <p>A private co-educational secondary college in Abuja, Nigeria, offering the Nigerian National Curriculum from JSS1 to SS3.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Academic Programmes</a></li>
+          <li><a href="teachers.html">Faculty</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Plot 245, Education District<br>
+          Abuja, Federal Capital Territory<br>
+          Nigeria
+        </address>
+        <p>Tel: +234 800 123 4567<br>
+        <a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></p>
+        <p>Office hours: Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Westbridge International College.</p>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <dialog id="course-modal" class="modal" aria-labelledby="course-modal-title">
+    <div class="modal-body" id="course-modal-body"></div>
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+  </dialog>
+</body>
+</html>

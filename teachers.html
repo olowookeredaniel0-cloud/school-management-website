@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teachers and Faculty | Westbridge International College</title>
+  <meta name="description" content="Searchable directory of Westbridge International College teachers and department heads.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <script>(function(){try{var t=localStorage.getItem("wic-theme");if(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/teachers.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Westbridge International College logo" class="brand-logo" width="44" height="44">
+        <span class="brand-text"><strong>Westbridge</strong><small>International College</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="teachers.html" aria-current="page" class="active">Teachers</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Teachers and Faculty</h1>
+        <p>Meet the educators who guide Westbridge students.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="filters" id="teacher-filters" role="search" aria-label="Filter faculty" onsubmit="return false">
+          <div class="filter-field filter-wide">
+            <label for="teacher-search">Search by name</label>
+            <input type="search" id="teacher-search" placeholder="Search by name, department or specialisation" autocomplete="off">
+          </div>
+          <div class="filter-field">
+            <label for="t-dept">Department</label>
+            <select id="t-dept"><option value="">All Departments</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="t-qual">Qualification</label>
+            <select id="t-qual">
+              <option value="">All Qualifications</option>
+              <option>PhD</option>
+              <option>Master&rsquo;s degree</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="t-position">Position</label>
+            <select id="t-position">
+              <option value="">All Positions</option>
+              <option>Head of Department</option>
+              <option>Subject Teacher</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="t-sort">Sort By</label>
+            <select id="t-sort">
+              <option value="name-asc">Name (A&ndash;Z)</option>
+              <option value="name-desc">Name (Z&ndash;A)</option>
+              <option value="experience">Most experience</option>
+              <option value="department">Department</option>
+            </select>
+          </div>
+          <div class="filter-field filter-actions">
+            <button type="button" id="t-reset" class="btn btn-outline">Reset filters</button>
+          </div>
+        </form>
+
+        <p id="teacher-count" class="result-count" aria-live="polite"></p>
+        <div class="grid grid-3" id="teacher-results"></div>
+        <div id="teacher-empty" class="empty-state" hidden>
+          <h3>No teachers found</h3>
+          <p>No staff members match your search and filters. Try a different keyword or reset the filters.</p>
+        </div>
+        <noscript><p class="note">The faculty directory needs JavaScript to display. Please enable it in your browser.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Westbridge International College</h3>
+        <p class="motto">Knowledge &bull; Character &bull; Excellence</p>
+        <p>A private co-educational secondary college in Abuja, Nigeria, offering the Nigerian National Curriculum from JSS1 to SS3.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Academic Programmes</a></li>
+          <li><a href="teachers.html">Faculty</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Plot 245, Education District<br>
+          Abuja, Federal Capital Territory<br>
+          Nigeria
+        </address>
+        <p>Tel: +234 800 123 4567<br>
+        <a href="mailto:info@westbridgecollege.edu.ng">info@westbridgecollege.edu.ng</a></p>
+        <p>Office hours: Monday&ndash;Friday, 8:00 AM&ndash;4:00 PM</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Westbridge International College.</p>
+    </div>
+  </footer>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <dialog id="teacher-modal" class="modal" aria-labelledby="teacher-modal-title">
+    <div class="modal-body" id="teacher-modal-body"></div>
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+  </dialog>
+</body>
+</html>
